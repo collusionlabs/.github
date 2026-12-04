@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" width="120" height="110">
+  <!-- Collusion Labs Mark — Direction B (opened up) -->
+  <!-- Three keeper nodes form outer triangle, convergence node floats free inside -->
+  <!-- No inner edges to center — proximity implies convergence -->
+
+  <!-- Outer triangle edges: 2.5px, square caps, ink color -->
+  <g stroke="#3A3650" stroke-width="2.5" stroke-linecap="square" fill="none">
+    <!-- Bottom edge: BL to BR -->
+    <line x1="22" y1="90" x2="98" y2="90"/>
+    <!-- Left edge: BL to Top -->
+    <line x1="22" y1="90" x2="60" y2="18"/>
+    <!-- Right edge: Top to BR -->
+    <line x1="60" y1="18" x2="98" y2="90"/>
+  </g>
+
+  <!-- Nodes -->
+  <!-- Top: Emergent collective value — coral orange, largest -->
+  <circle cx="60" cy="18" r="7" fill="#FF8A65"/>
+  <!-- Bottom-left: Keeper node — sky blue -->
+  <circle cx="22" cy="90" r="6" fill="#64B5F6"/>
+  <!-- Bottom-right: Keeper node — coral red -->
+  <circle cx="98" cy="90" r="6" fill="#EF5350"/>
+  <!-- Center: Platform convergence — sunflower, smallest, floats free -->
+  <circle cx="60" cy="66" r="4.5" fill="#FFD54F"/>
+</svg>

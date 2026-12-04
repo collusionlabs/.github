@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" width="120" height="110">
+  <!-- Collusion Labs Mark — Direction B (opened up) — DARK MODE -->
+  <g stroke="#8B80C4" stroke-width="2.5" stroke-linecap="square" fill="none">
+    <line x1="22" y1="90" x2="98" y2="90"/>
+    <line x1="22" y1="90" x2="60" y2="18"/>
+    <line x1="60" y1="18" x2="98" y2="90"/>
+  </g>
+  <circle cx="60" cy="18" r="7" fill="#FF8A65"/>
+  <circle cx="22" cy="90" r="6" fill="#64B5F6"/>
+  <circle cx="98" cy="90" r="6" fill="#EF5350"/>
+  <circle cx="60" cy="66" r="4.5" fill="#FFD54F"/>
+</svg>

@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/collusion-logo-dark.svg">
+    <img src="assets/collusion-logo.svg" alt="Collusion Labs" width="120">
+  </picture>
+</p>
+
 # Collusion Labs
 
 **Cooperative infrastructure for makers who own their work.**
